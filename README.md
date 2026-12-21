@@ -8,27 +8,27 @@
 
 ## What I'm exploring
 
-- **When should an AI say no, and who grades it?** → [AI shopping advisor](https://github.com/davidasobrinho/ai-shopping-advisor)
+- **Would you trust an AI that tells you not to buy?** → [AI shopping advisor](https://github.com/davidasobrinho/ai-shopping-advisor)
 - **Agents that learn from my corrections.** → Job scan agent
-- **AI that knows your context.** → [Wine cellar app](https://github.com/davidasobrinho/AI.cellar)
-- **Taste you own,** kept with you and not inside each app. → Building next
+- **AI that learns my palate.** → [Wine cellar app](https://github.com/davidasobrinho/AI.cellar)
+- **Live more, prompt less.** Refine my taste in real life and keep it in one place, so AI gets it right without me spelling it out. → Building next
 
 ## What I've built
 
-| | What it does | Result |
-|---|---|---|
-| **[AI shopping advisor](https://github.com/davidasobrinho/ai-shopping-advisor)** | Answers questions, shows the product on a person or in a room, and says when it isn't right for you | The AI judge agrees with me on 75%, against an 85% target. A person still checks quality |
-| **[Wine cellar app](https://github.com/davidasobrinho/AI.cellar)** | Reads a label from a photo and recommends from the wines you own | In use for my own cellar. Next: an agent that suggests what to buy |
-| **Job scan agent** · private | Reviews new product roles every night and explains each decision. Runs in my agents hub, where each agent is tracked | Repeated corrections become rules. Whether it beats searching by hand is still open |
-| **[City guide](https://github.com/davidasobrinho/sobri-porto-guide)** · [live](https://guide.sobri.pt/) | Our city through our own eyes: a map and our own reviews for guests on the go | A practical tool that grows every year. No AI needed |
+| | What it does | Result | Where it's going |
+|---|---|---|---|
+| **[AI shopping advisor](https://github.com/davidasobrinho/ai-shopping-advisor)** | Answers questions, says when a piece isn't right for you, and shows it on a model, in a room or on your own photo | The AI judge agrees with me on 75%, against an 85% target. A person still checks quality | Try it on yourself, at true size, before you buy |
+| **[Wine cellar app](https://github.com/davidasobrinho/AI.cellar)** | Reads labels from photos. My palate, built from my ratings and a taste profile on six scales, makes every recommendation personal, and the sommelier says what it based each one on | In use for my own cellar | A wine subscription built around my palate: an agent that buys within a monthly budget I set |
+| **Job scan agent** · private | Reviews new product roles every night and explains each decision. Runs in my agents hub | Repeated corrections become rules. Whether it beats searching by hand is still open | One hub that shows each agent's cost, how it works and what it learned, with evals to tune it |
+| **[City guide](https://github.com/davidasobrinho/sobri-porto-guide)** · [live](https://guide.sobri.pt/) | Our city through our own eyes: a map and our own reviews for guests on the go | A practical tool. No AI needed | Always in the know: places come in and drop out as the city changes |
 
 My apps share one design system, so a change to the look reaches all of them.
 
 ## Building next · planned
 
 - **Guest house tool:** guest registration, calendar sync and messages, replacing a paid tool.
-- **Buying agent** in the wine cellar app: one suggestion a month within a budget. I decide.
-- **Personal taste archive,** starting with wine.
+- **Wine subscription agent** in the wine cellar app.
+- **Personal taste archive:** what I read, hear, taste and visit, kept in one place for AI to work from. Starting with wine.
 
 ## How I work
 
