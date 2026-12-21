@@ -19,13 +19,13 @@
 | | What it does | Result | Where it's going |
 |---|---|---|---|
 | **My AI setup** · private | My context, rules and skills in one place, with a chief of staff agent that keeps my plan | I use it daily. Claude Code, Codex and other tools can read it | Grows with my needs, on whichever model fits best |
-| **PM skills** · private | Skills that run PM work my way. A case study runs in four checkpoints, with a second model reviewing as the hiring manager before I see it | Written from a real case retro. Still proving it cuts rounds | Discovery, specs, user stories and tickets: from a new idea to a ready backlog. Public once they work |
+| **PM skills** · private | Skills that run PM work my way. A case study stops for my sign-off four times: brief, evidence, story, then build. A second AI reviews it as the hiring manager before I see it | Written from a real case retro. Still proving it cuts rounds | Discovery, specs, user stories and tickets, plus UX and design: from a new idea to a ready backlog, with a look that doesn't feel AI-made. Public once they work |
 | **[AI shopping advisor](https://github.com/davidasobrinho/ai-shopping-advisor)** | Answers questions, says when a piece isn't right for you, and shows it on a model, in a room or on your own photo | The AI judge agrees with me on 75%, against an 85% target. A person still checks quality | Try it on yourself, at true size, before you buy |
 | **[Wine cellar app](https://github.com/davidasobrinho/AI.cellar)** | Reads labels from photos. My palate, built from my ratings and a taste profile on six scales, makes every recommendation personal, and the sommelier says what it based each one on | In use for my own cellar | A wine subscription built around my palate: an agent that buys within a monthly budget I set |
 | **Job scan agent** · private | Reviews new product roles every night and explains each decision. Runs in my agents hub | Repeated corrections become rules. Whether it beats searching by hand is still open | One hub that shows each agent's cost, how it works and what it learned, with evals to tune it |
 | **[City guide](https://github.com/davidasobrinho/sobri-porto-guide)** · [live](https://guide.sobri.pt/) | Our city through our own eyes: a map and our own reviews for guests on the go | A practical tool. No AI needed | Always in the know: places come in and drop out as the city changes |
 
-My apps share one design system, so a change to the look reaches all of them.
+No waiting on a designer: my apps share one design system I keep evolving, so a change to the look reaches all of them.
 
 ## Building next · planned
 
