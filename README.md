@@ -1,6 +1,6 @@
 # David Sobrinho
 
-**Product Manager building with AI: agents, evals, and how AI products feel.**
+**Product Manager building with AI. Exploring agents, evals, and what happens to my taste when AI chooses.**
 
 *I'm curious what AI does to taste. When an assistant chooses for you, whose taste is it?*
 
