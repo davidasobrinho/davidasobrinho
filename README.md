@@ -1,8 +1,8 @@
 # David Sobrinho
 
-**Product Manager building with AI. Exploring agents, evals, and what happens to my taste when AI chooses.**
+**Product Manager building with AI. Exploring agents, evals, and what AI does to my taste.**
 
-*I'm curious what AI does to taste. When an assistant chooses for you, whose taste is it?*
+*Where does my taste come from, and is it still mine when AI helps me choose and build?*
 
 8+ years of experience across SaaS, fintech and marketplaces. At Salsify, I own AI-powered Syndication. Here I build my own, end to end, with Claude Code.
 
